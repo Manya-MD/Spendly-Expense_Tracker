@@ -1,0 +1,7 @@
+project_id = "mbhknsqbcjldmosgdpqw"
+
+[functions.ai-insights]
+verify_jwt = false
+
+[functions.parse-expense]
+verify_jwt = false
